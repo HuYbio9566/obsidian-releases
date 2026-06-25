@@ -35568,7 +35568,7 @@
   },
   {
     "id": "note-layout-toolbar",
-    "name": "Note Layout Toolbar",
+    "name": "Layout Toolbar",
     "author": "HuYbio9566",
     "description": "A floating toolbar for per-note layout, heading colors, and table formatting.",
     "repo": "HuYbio9566/obsidian-note-layout-toolbar"
