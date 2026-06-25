@@ -35567,10 +35567,10 @@
     "repo": "hyoyoonnam/image-paste-on-github"
   },
   {
-    "id": "note-layout-toolbar",
+    "id": "layout-toolbar",
     "name": "Layout Toolbar",
     "author": "HuYbio9566",
     "description": "A floating toolbar for per-note layout, heading colors, and table formatting.",
-    "repo": "HuYbio9566/obsidian-note-layout-toolbar"
+    "repo": "HuYbio9566/obsidian-layout-toolbar"
   }
 ]
