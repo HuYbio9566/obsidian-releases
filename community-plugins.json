@@ -35565,5 +35565,12 @@
     "author": "HyoYoonNam",
     "description": "Upload pasted images to your GitHub repository and insert the raw CDN link automatically instead of saving them locally. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hyoyoonnam/image-paste-on-github"
+  },
+  {
+    "id": "note-layout-toolbar",
+    "name": "Note Layout Toolbar",
+    "author": "HuYbio9566",
+    "description": "A floating toolbar for per-note layout, heading colors, and table formatting.",
+    "repo": "HuYbio9566/obsidian-note-layout-toolbar"
   }
 ]
